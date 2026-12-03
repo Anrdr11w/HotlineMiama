@@ -1,8 +1,8 @@
 import java.awt.Color;
 import java.awt.Graphics2D;
 class Player {
-    private int playerX = 350;
-    private int playerY = 250;
+    public int playerX = 350;
+    public int playerY = 250;
     private int speed = 5;
     int size = 24;
 
